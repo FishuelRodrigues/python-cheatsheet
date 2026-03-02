@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Usage: node parse.js
-//"Vladik was here"
+// "I wanna be happy"
 
 // Script that creates index.html out of web/template.html and README.md.
 //
